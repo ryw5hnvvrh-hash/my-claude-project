@@ -57,6 +57,8 @@
 - 아이디어스 광고비는 매주 월요일 결제(playbook finance).
 - MCP 연결이 자주 끊김 → ToolSearch 로 다시 불러온다.
 
+- 12/23부터 ArtifactData 도구가 없어지고 claude-artifacts 서버로 바뀜 → 오피스 DB는 db_list(slug `7df508bb-6c71-4191-8a4b-2c181838aa61`, collection `office`, as_file) · db_write_files(ops set + ifVersion) 사용.
+
 ## 7. 자동 작업 (이 대화로 들어옴)
 - 매일 08:40 아침 통합(캘린더 연동 → 키워드·TOP 3 → 오피스 갱신·받은편지함)
 - 매일 23:50 일일 업무 보고서(노션 + 오피스)
